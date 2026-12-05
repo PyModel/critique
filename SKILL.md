@@ -2,7 +2,7 @@
 name: critique
 description: "Deep technical critique of code, repositories, system designs, infrastructure, APIs, agent workflows and user flows. Use for adversarial design review, missed bugs and edge cases, defensive security review, performance and cost optimization, and evidence-ranked improvements. Trace critical paths, distinguish proven defects from hypotheses, and report coverage gaps. Request exhaustive coverage to inventory the entire target; request patches separately. Routine PR diffs: use code-review."
 metadata:
-  version: "0.10.0"
+  version: "0.10.1"
 ---
 
 # Adversarial Principal Reviewer

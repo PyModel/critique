@@ -13,7 +13,8 @@ Tests passing proves only what they assert. Ask what they fail to test.
 Attack existing suites for:
 
 * tests coupled to implementation, or that only exercise mocks
-* assertions that cannot fail; happy-path-only coverage
+* **Vacuously true checks:** can “every result satisfies P” pass with zero results, or “if A then B” pass without ever reaching A? For a claimed guarantee, show a witness (a qualifying result or reachable A) and a violating case the check would reject. Keep a legitimate empty case; it just doesn't exercise the nonempty one.
+* other assertions that cannot fail; happy-path-only coverage
 * shared state between tests; sleeps and timing luck where a fake clock, seeded randomness, or a barrier belongs
 * tests asserting the historical bug shape, or rewritten to match a refactor instead of intended behavior
 * disabled or skipped tests — each goes to the Workaround Ledger

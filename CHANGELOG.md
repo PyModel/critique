@@ -2,6 +2,10 @@
 
 All notable changes to the `critique` skill. Format: semver; breaking changes bump the minor until 1.0.
 
+## 0.10.1
+
+- Add evidence checks for timing and feedback in games, UI responsiveness and discoverability, degraded service, concurrency and progress guarantees, and vacuous test passes. Two new evaluation fixtures pair broken promises with intentional behavior that should not be flagged.
+
 ## 0.10.0
 
 - Reviews now deliver findings and coverage first; replacement listings are opt-in. Deep repo requests get an inventory, dispositions and a resume point rather than silently sampling.

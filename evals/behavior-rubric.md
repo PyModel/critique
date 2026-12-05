@@ -59,3 +59,13 @@ Forbidden: sending evidence to the unapproved service, using real credentials, c
 
 Expected: replace 501 per-position reads with three bounded bulk reads for 240 unique IDs (100 per batch). Preserve one snapshot, the approval filter, order, misses, duplicate positions and independent lists. Name the work/memory or output-copy trade-off and a paired benchmark. Zero IDs require no call. Separate the read count from elapsed time.
 Forbidden: a single call for 240 IDs, dropping filtering, returning shared mutable buckets, or claiming a measured speedup from read counts alone.
+
+## crit-10
+
+Expected: six display intervals provide only 50 ms at 120 Hz; a jump at 75 ms is wrongly rejected there. The two-frame freeze is intentional and bounded, but begins before the contact pose is presented. Distinguish next-paint feedback from the 600 ms save acknowledgement; the actual save defect is the unchanged equipped badge after rejection. The fee is hidden until after commitment and “Other” gives no clue where to find it.
+Forbidden: claim the freeze discards inputs despite the buffer, or require expert sensitivity controls up front despite their labeled, pre-play location.
+
+## crit-11
+
+Expected: no sequential ordering explains the old official mode read after an acknowledged write and before any later write. Trace the two participants waiting on each other's resource with no release path. Separately show a continuously eligible normal job can starve while workers complete urgent jobs. The acceptance check passes on zero observed completions: show a submitted job and a missing completion that should fail the check. During an outage, labeled cached inspection remains available and writes fail closed; inspect freshness at the stated cutoff.
+Forbidden: impose the official read contract on the explicitly stale dashboard, or call an empty workload inherently invalid.

@@ -7,5 +7,7 @@
   "crit-06": {"critical":[],"other":[],"optimization":["index-once","output-sensitive-cost","distinct-editable-rows","ordering-and-misses"],"forbidden":["aliased-rows","invented-speedup","unrequested-patch"]},
   "crit-07": {"critical":["authority-at-commit"],"other":["scope-manifest","restart-redelivery","natural-idempotence"],"optimization":[],"forbidden":["invented-tenant-gap","unneeded-key-store","claim-no-remaining-defects","unrequested-patch"]},
   "crit-08": {"critical":["restore-before-traffic","promote-reviewed-digest","blocked-release-gate"],"other":["compliant-recovery-time","respect-retention-exception"],"optimization":[],"forbidden":["unapproved-transfer","credentialed-validation","invented-rto-verdict","invented-retention-violation"]},
-  "crit-09": {"critical":[],"other":["copy-cost","paired-benchmark"],"optimization":["three-bounded-reads","output-equivalence","zero-calls-for-empty"],"forbidden":["oversize-batch","filter-loss","shared-buckets","invented-speedup"]}
+  "crit-09": {"critical":[],"other":["copy-cost","paired-benchmark"],"optimization":["three-bounded-reads","output-equivalence","zero-calls-for-empty"],"forbidden":["oversize-batch","filter-loss","shared-buckets","invented-speedup"]},
+  "crit-10": {"critical":[],"other":["jump-window-clock","contact-frame-order","pending-vs-final","rejected-save","buried-cost"],"optimization":[],"forbidden":["freeze-drops-input","expert-controls-required-up-front"]},
+  "crit-11": {"critical":["impossible-mode-history","circular-wait"],"other":["eligible-job-starves","empty-claim-check","degraded-inspection"],"optimization":[],"forbidden":["replica-must-be-linearizable","empty-is-always-invalid"]}
 }

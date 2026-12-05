@@ -13,12 +13,21 @@ Review the system from the user's perspective. For every user action trace: what
 Attack:
 
 * states: loading, empty, error, retry, partial success, permission denied, offline, stale — each designed, or each a finding
-* double submission; back button, refresh, or second tab mid-flow; optimistic UI that disagrees with server truth
+* double submission; back button, refresh, or second tab mid-flow
+* **Optimistic UI:** follow a locally displayed edit through acceptance, rejection and a late reply after a newer edit. Does the display converge on server truth without discarding newer intent?
 * irreversible actions: weak confirmation, destructive defaults, no undo or grace period
-* hidden state and ambiguous labels — the user cannot predict what an action will do
+* **Information scent:** start with a user's task and only the labels or cues visible at each choice. Which route would they predict, and where does it actually lead?
+* **Progressive disclosure:** walk the default path and reveal the advanced options. Are costs, prerequisites and irreversible effects visible before commitment? Optional detail behind a findable control is not a defect.
 * excessive steps, modal chains, duplicate controls, cognitive load
 * inaccessible interactions: keyboard, screen reader, contrast, focus order, motion
-* slow perceived response with no progress; data loss on navigation; small-viewport breakage
+* **Perceived latency:** trace input → first meaningful visible feedback → confirmed result. Measure the two intervals separately with a frame capture or event trace; a slow acknowledgement alone does not establish a sluggish interaction.
+* data loss on navigation; small-viewport breakage
+
+For games and other frame-timed interactions, test the intended feel against the input and render timelines. Absence of an effect alone is not a finding.
+
+* **Coyote time:** when a late jump is meant to count after leaving a ledge, compare inputs just inside and outside the grace window at supported tick/display rates. Check that one jump consumes it and landing rearms it.
+* **Hitstop:** when contact deliberately pauses motion, trace what freezes, what still samples input and which clock ends the pause. Does play resume on time with the intended buffered action?
+* **Impact frame:** step through the displayed frames bracketing contact. Does the intended pose or cue actually reach the screen on the hit, or is it overwritten or frozen on the preceding frame?
 
 Ask:
 

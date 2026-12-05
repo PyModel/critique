@@ -28,7 +28,7 @@ For every important operation, determine persisted state, externally visible sta
 * partial success reported as plain success or plain failure, or stored and later read as complete
 * a trusted caller's broken precondition handled like bad input (retried, defaulted) — or hostile input handled like a bug (assertion, crash)
 * authorization, tenancy, or a spend or abuse limit that turns permissive when its check or its store fails
-* a fallback that drops a constraint the primary path enforces, serves stale data unbounded and unlabeled, or cannot absorb the load redirected to it
+* **Graceful degradation:** when a dependency slows or fails, trace one task that should remain usable and one that must stop. Check the fallback's constraints, capacity and freshness, what the caller is told, and how normal service resumes. Failing closed is correct where no safe reduced service exists.
 * recovery that adds load to the system it recovers — retry storms, cache rebuilds, backlog drains with no bound
 * a deadline each layer restarts instead of passing down what remains; cancellation assumed to undo a committed effect
 
